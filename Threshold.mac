@@ -1,0 +1,7 @@
+#/process/had/rdm/thresholdForVeryLongDecayTime 1.0e60 year
+#/grdm/thresholdForVeryLongDecayTime 1.0e60 year
+/run/verbose 2
+/tracking/verbose 2
+
+/run/beamOn 20
+
